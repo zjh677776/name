@@ -51,7 +51,7 @@ def run():
     # ==========================================
     # 2. 侧边栏导航与数据流控制
     # ==========================================
-    st.sidebar.title("✈️ FlightTwin 系统导航 v2")
+    st.sidebar.title("✈️ FlightTwin 系统导航")
     page = st.sidebar.radio(
         "选择功能模块：",
         ["1. FlightTwin 数字孪生模拟器", "2. PilotGuard 认知负荷测试", "3. 实验数据与分析报告 (Conrad Research)"]
@@ -413,7 +413,6 @@ def main():
 
 if __name__ == "__main__":
     main()
-
 
 
 
